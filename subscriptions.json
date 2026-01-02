@@ -1,0 +1,12 @@
+{
+  "608204534": {
+    "all": true,
+    "practice": true,
+    "qualifying": true,
+    "sprint": true,
+    "race": true,
+    "timezone": "Europe/Vilnius",
+    "utc_offset": 2,
+    "lang": "en"
+  }
+}
