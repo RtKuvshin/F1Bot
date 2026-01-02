@@ -17,6 +17,8 @@ import os
 import traceback
 
 from config import BOT_TOKEN, ADMIN_CHAT_ID
+bot = Bot(token=BOT_TOKEN)
+
 
 # ---------------- Config / defaults ----------------
 SUB_FILE = "subscriptions.json"
